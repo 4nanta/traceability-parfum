@@ -1,0 +1,122 @@
+:root {
+    --dark-navy: #0f172a;
+    --soft-purple: #818cf8;
+    --pastel-blue: #38bdf8;
+    --glass-bg: rgba(255, 255, 255, 0.8);
+}
+
+body {
+    background-color: #f1f5f9; /* Abu-abu kebiruan lembut */
+    font-family: 'Inter', sans-serif;
+    color: var(--dark-navy);
+}
+
+/* Navbar Modern */
+.navbar {
+    background: rgba(15, 23, 42, 0.95) !important; /* Navy gelap semi transparan */
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--pastel-blue) !important;
+}
+
+.nav-link {
+    color: rgba(255,255,255,0.7) !important;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--soft-purple) !important;
+}
+
+/* Card Dashboard Modern */
+.card {
+    border: 1px solid rgba(255, 255, 255, 0.3); /* Border tipis */
+    border-radius: 20px; /* Lebih membulat ala UI startup */
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(15px); /* Efek kaca/blur */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efek saat kursor diarahkan ke kartu */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(129, 140, 248, 0.15); /* Bayangan ungu lembut */
+}
+
+/* Mengatur warna teks di dalam card agar terlihat bersih */
+.card-title {
+    font-weight: 600;
+    color: var(--dark-navy);
+}
+
+/* Tabel Modern */
+.table-container {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.table {
+    border-collapse: separate;
+    border-spacing: 0 10px; /* Memberi jarak antar baris */
+}
+
+.table thead th {
+    border: none;
+    text-transform: uppercase;
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+    color: #64748b;
+    padding: 15px;
+}
+
+.table tbody tr {
+    background: #ffffff;
+    transition: all 0.3s ease;
+    border-radius: 10px;
+}
+
+.table tbody tr:hover {
+    transform: scale(1.01);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    background: #f8fafc;
+}
+
+.table tbody td {
+    border: none;
+    padding: 15px;
+}
+
+/* Styling Timeline agar futuristik */
+.timeline {
+    border-left: 2px solid rgba(129, 140, 248, 0.2);
+}
+
+.timeline-dot {
+    width: 14px;
+    height: 14px;
+    background: var(--soft-purple);
+    border-radius: 50%;
+    border: 3px solid #fff;
+    box-shadow: 0 0 10px var(--soft-purple); /* Efek glow */
+    transition: all 0.3s ease;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 16px;
+    transition: transform 0.3s ease;
+}
+
+.glass-card:hover {
+    transform: translateX(5px);
+    border-color: var(--soft-purple);
+}
